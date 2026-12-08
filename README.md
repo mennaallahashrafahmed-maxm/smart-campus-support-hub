@@ -40,3 +40,7 @@ The project focuses on documentation, task organization, version control, and te
 
 ## Team
 This project is developed collaboratively by two students as part of the Advanced Information Systems course.
+
+## Problem Statement Review
+
+The university community may face difficulties when requesting technical support because support services are not always centralized. Students, faculty members, and administrative staff need a clear and organized way to report technical issues, follow up on requests, and access support services.
